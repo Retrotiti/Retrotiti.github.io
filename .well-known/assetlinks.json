@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.retrotiti.neurospace",
+      "sha256_cert_fingerprints": [
+        "B9:D3:8D:AD:CF:BC:12:03:83:DA:F9:3A:C9:10:68:33:DB:2E:35:92:E1:22:3F:B9:48:71:9F:8A:6A:E7:6E:B2"
+      ]
+    }
+  }
+]
